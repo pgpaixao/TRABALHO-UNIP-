@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Seleção de Módulos - Projeto Sustentabilidade PRO+</title>
+    <link rel="icon" href="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="desktop ativa">
+        <header>
+            <div class="logo" onclick="abrirTela('home')">
+                <img src="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <span onclick="abrirTela('modulos')">Iniciar Curso</span>
+                <span onclick="abrirTela('quiz_geral')">Iniciar Quiz Sustentável</span>
+                <span onclick="abrirTela('sobre')">Sobre nós</span>
+            </div>
+            <div class="user-icon"></div>
+        </header>
+        <div class="modulo-container">
+            <div class="modulo-titulo-principal">Seleção de Módulos</div>
+            <p class="texto-conteudo" style="text-align: center; margin-bottom: 30px;">Escolha um módulo para começar. Cada módulo exibe seu status: <strong>Pendente</strong> enquanto não concluído ou <strong>Teste finalizado</strong> após o término.</p>
+            <div class="modulo-lista">
+                <div class="modulo-card">
+                    <div>
+                        <div class="subtitulo">Módulo 1</div>
+                        <p class="texto-conteudo">Fundamentos do Aquecimento Global: Causas e Evidências.</p>
+                    </div>
+                    <div class="modulo-actions">
+                        <span id="status-modulo-1" class="status status-pendente">Pendente</span>
+                        <button class="btn-geral btn-home" onclick="abrirTela('aula')">Abrir</button>
+                    </div>
+                    <p id="pontuacao-modulo-1" class="nota-modulo"></p>
+                </div>
+                <div class="modulo-card">
+                    <div>
+                        <div class="subtitulo">Módulo 2</div>
+                        <p class="texto-conteudo">Próximos conceitos sobre impactos climáticos e adaptação.</p>
+                    </div>
+                    <div class="modulo-actions">
+                        <span id="status-modulo-2" class="status status-pendente">Pendente</span>
+                        <button class="btn-geral btn-home" onclick="abrirTela('modulo2')">Abrir</button>
+                    </div>
+                    <p id="pontuacao-modulo-2" class="nota-modulo"></p>
+                </div>
+                <div class="modulo-card">
+                    <div>
+                        <div class="subtitulo">Módulo 3</div>
+                        <p class="texto-conteudo">Estratégias para mitigação e soluções sustentáveis.</p>
+                    </div>
+                    <div class="modulo-actions">
+                        <span id="status-modulo-3" class="status status-pendente">Pendente</span>
+                        <button class="btn-geral btn-home" onclick="abrirTela('modulo3')">Abrir</button>
+                    </div>
+                    <p id="pontuacao-modulo-3" class="nota-modulo"></p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

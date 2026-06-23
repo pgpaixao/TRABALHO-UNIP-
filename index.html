@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Sustentabilidade PRO+</title>
+    <link rel="icon" href="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+ 
+    <div id="home" class="desktop ativa">
+        <header>
+            <div class="logo" onclick="abrirTela('home')">
+                <img src="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <span onclick="abrirTela('modulos')">Iniciar Curso</span>
+                <span onclick="abrirTela('quiz_geral')">Iniciar Quiz Sustentável</span>
+                <span onclick="abrirTela('sobre')">Sobre nós</span>
+            </div>
+            <div class="user-icon"></div>
+        </header>
+        <section class="sessao">
+            <div class="bg-verde-topo"></div>
+            <div class="info">
+                <h2>Aquecimento Global</h2>
+                <h3>Entenda, Aja e Faça a Diferença</h3>
+                <p>Descubra o que está por trás do aquecimento global e como ele impacta o nosso planeta. Neste curso, você vai aprender as principais causas, conhecer soluções práticas para reduzir seus efeitos e entender como suas ações podem contribuir para um futuro mais sustentável. Ao final, teste seus conhecimentos com um quiz e veja o quanto você evoluiu!</p>
+                <button class="btn-geral btn-home" onclick="abrirTela('modulos')">Começar Curso</button>
+            </div>
+            <div class="visual">
+                <div class="circulo-vazado"><img src="photos/Group%2022.png" alt="Imagem principal"></div>
+            </div>
+        </section>
+        <section class="sessao">
+            <div class="bg-azul-baixo"></div>
+            <div class="visual">
+                <div class="circulo-vazado"><img src="photos/Group%2023.png" alt="Imagem do quiz"></div>
+            </div>
+            <div class="info" style="padding-left: 40px;">
+                <h2>Quão Sustentável Você É?</h2>
+                <p>Você já parou para pensar no impacto das suas escolhas no meio ambiente? Responda a este quiz rápido e descubra o seu nível de sustentabilidade! Avalie seus hábitos do dia a dia, desde consumo até descarte, e receba uma pontuação que mostra o quanto você contribui para um planeta mais saudável. No final, veja dicas personalizadas para melhorar ainda mais!</p>
+                <button class="btn-geral btn-quiz-cor" onclick="abrirTela('quiz_geral')">Começar Quiz</button>
+            </div>
+        </section>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

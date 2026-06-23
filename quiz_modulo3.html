@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Módulo 3 - Projeto Sustentabilidade PRO+</title>
+    <link rel="icon" href="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="desktop ativa">
+        <header>
+            <div class="logo" onclick="abrirTela('home')">
+                <img src="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <span onclick="abrirTela('modulos')">Iniciar Curso</span>
+                <span onclick="abrirTela('quiz_geral')">Iniciar Quiz Sustentável</span>
+                <span onclick="abrirTela('sobre')">Sobre nós</span>
+            </div>
+            <div class="user-icon"></div>
+        </header>
+        <div class="modulo-container">
+            <div class="modulo-titulo-principal">Prova – Módulo 3</div>
+            <p class="texto-conteudo" style="margin-bottom: 30px;">Assinale a alternativa correta para cada questão.</p>
+            <form id="form-quiz-modulo3">
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">1. O principal objetivo da mitigação das mudanças climáticas é:</div>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> a) Aumentar a resiliência de comunidades a eventos extremos.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="correto"> b) Reduzir as emissões de gases de efeito estufa e aumentar os sumidouros de carbono.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> c) Construir diques e barreiras contra a elevação do mar.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> d) Desenvolver vacinas contra doenças tropicais.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">2. Qual dos seguintes é considerado um exemplo de adaptação ao aquecimento global?</div>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> a) Substituir usinas a carvão por parques eólicos.</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="correto"> b) Criar cultivares de milho mais resistentes à seca.</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> c) Aumentar a frota de veículos elétricos.</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> d) Capturar metano em aterros sanitários.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">3. O Acordo de Paris tem como meta de temperatura:</div>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> a) Manter o aquecimento abaixo de 3 °C até 2100.</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> b) Limitar o aumento a exatamente 2 °C, sem mencionar 1,5 °C.</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="correto"> c) Manter o aumento bem abaixo de 2 °C, com esforços para limitá-lo a 1,5 °C.</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> d) Reduzir a temperatura global em 1,5 °C em relação aos níveis atuais.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">4. No contexto do Acordo de Paris, a sigla NDC significa:</div>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> a) Núcleo de Desenvolvimento Climático.</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="correto"> b) Contribuição Nacionalmente Determinada.</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> c) Norma de Descarbonização Compulsória.</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> d) Nova Diretriz de Carbono.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">5. Qual tecnologia é um exemplo de emissão negativa?</div>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> a) Painéis solares para gerar eletricidade.</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> b) Carros elétricos movidos a bateria.</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="correto"> c) Bioenergia com captura e armazenamento de carbono (BECCS).</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> d) Turbinas eólicas offshore.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">6. A economia circular contribui para a mitigação porque:</div>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> a) Incentiva a extração de novas matérias-primas.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="correto"> b) Reduz emissões ao manter materiais em uso e minimizar resíduos.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> c) Prioriza o descarte em aterros sanitários.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> d) Promove exclusivamente o uso de plásticos biodegradáveis.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">7. Qual ação individual tem maior potencial para reduzir as emissões pessoais de gases de efeito estufa relacionadas à alimentação?</div>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> a) Aumentar o consumo de frutas importadas.</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="correto"> b) Reduzir o consumo de carne vermelha e laticínios.</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> c) Comprar apenas alimentos congelados.</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> d) Consumir exclusivamente peixes de criadouros.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">8. O que são os “créditos de carbono” frequentemente associados ao Protocolo de Kyoto e mercados voluntários?</div>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> a) Impostos aplicados a todos os combustíveis fósseis.</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="correto"> b) Autorizações negociáveis que permitem emitir uma tonelada de CO₂ equivalente.</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> c) Multas pagas por países que não cumprirem metas de desmatamento.</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> d) Subsídios para a compra de veículos elétricos.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">9. A geoengenharia solar, como a injeção de aerossóis na estratosfera, é uma proposta que:</div>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> a) Já é amplamente utilizada e aceita internacionalmente.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> b) Resolveria definitivamente o aquecimento sem consequências.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="correto"> c) Poderia reduzir temporariamente a temperatura, mas envolve riscos éticos e ambientais.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> d) Aumenta a biodiversidade ao refletir luz solar.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">10. A principal diferença entre mitigação e adaptação é:</div>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> a) Mitigação é local; adaptação é global.</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="correto"> b) Mitigação reduz as causas do aquecimento; adaptação lida com seus efeitos.</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> c) Mitigação é responsabilidade apenas de empresas; adaptação é dos governos.</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> d) Adaptação é mais cara e menos importante que mitigação.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">11. O financiamento climático previsto no Acordo de Paris indica que países desenvolvidos devem mobilizar, a partir de 2020, ao menos:</div>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> a) US$ 10 bilhões por ano para todos os países.</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="correto"> b) US$ 100 bilhões por ano para países em desenvolvimento.</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> c) US$ 1 trilhão até 2030 exclusivamente para energia nuclear.</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> d) Recursos ilimitados enquanto perdurarem os efeitos da pandemia.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">12. Qual das alternativas apresenta apenas ações de mitigação?</div>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> a) Construção de diques, reflorestamento e sistemas de alerta.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="correto"> b) Substituição de termelétricas a carvão por solar, eficiência energética e reflorestamento.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> c) Dessalinização com energia solar, sementes resistentes à seca e diques.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> d) Planos de evacuação, controle de vetores e abrigos climatizados.</label>
+                </div>
+            </form>
+            <button class="btn-geral" onclick="processarResultadoModulo3()">Ver Meu Resultado Final</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

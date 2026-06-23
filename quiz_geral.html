@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Geral - Projeto Sustentabilidade PRO+</title>
+    <link rel="icon" href="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="desktop ativa">
+        <header>
+            <div class="logo" onclick="abrirTela('home')">
+                <img src="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <span onclick="abrirTela('modulos')">Iniciar Curso</span>
+                <span onclick="abrirTela('quiz_geral')">Iniciar Quiz Sustentável</span>
+                <span onclick="abrirTela('sobre')">Sobre nós</span>
+            </div>
+            <div class="user-icon"></div>
+        </header>
+        <div class="modulo-container">
+            <div class="modulo-titulo-principal" style="color: #40af9b;">SOU SUSTENTÁVEL?</div>
+            <form id="form-quiz-geral">
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo" style="color: #40af9b;">Questão 1</div>
+                    <p class="pergunta-texto">Sobre o descarte de eletrônicos e tecnologia:</p>
+                    <label class="opcao-item"><input type="radio" name="g1" value="20"> a) Só troco se parar de funcionar e reciclo corretamente.</label>
+                    <label class="opcao-item"><input type="radio" name="g1" value="10"> b) Compro novos a cada 2 anos e guardo os velhos.</label>
+                    <label class="opcao-item"><input type="radio" name="g1" value="5"> c) Jogo cabos e pilhas no lixo comum às vezes.</label>
+                    <label class="opcao-item"><input type="radio" name="g1" value="0"> d) Troco de celular todo ano para ter o último modelo.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo" style="color: #40af9b;">Questão 2</div>
+                    <p class="pergunta-texto">Qual sua principal escolha na alimentação?</p>
+                    <label class="opcao-item"><input type="radio" name="g2" value="20"> a) Priorizo feiras locais e reduzi muito a carne vermelha.</label>
+                    <label class="opcao-item"><input type="radio" name="g2" value="10"> b) Compro o que é prático, mas tento não desperdiçar.</label>
+                    <label class="opcao-item"><input type="radio" name="g2" value="5"> c) Peço muito delivery (muitas embalagens descartáveis).</label>
+                    <label class="opcao-item"><input type="radio" name="g2" value="0"> d) Como carne vermelha em todas as refeições.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo" style="color: #40af9b;">Questão 3</div>
+                    <p class="pergunta-texto">Como você lida com a energia em casa?</p>
+                    <label class="opcao-item"><input type="radio" name="g3" value="20"> a) Tiro aparelhos da tomada e uso luz natural.</label>
+                    <label class="opcao-item"><input type="radio" name="g3" value="10"> b) Apago as luzes, mas deixo aparelhos em stand-by.</label>
+                    <label class="opcao-item"><input type="radio" name="g3" value="5"> c) Tomo banhos demorados e esqueço luzes acesas.</label>
+                    <label class="opcao-item"><input type="radio" name="g3" value="0"> d) Uso ar-condicionado o dia todo sem necessidade.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo" style="color: #40af9b;">Questão 4</div>
+                    <p class="pergunta-texto">Sobre o consumo de roupas e moda:</p>
+                    <label class="opcao-item"><input type="radio" name="g4" value="20"> a) Uso brechós e conserto minhas peças.</label>
+                    <label class="opcao-item"><input type="radio" name="g4" value="10"> b) Compro apenas quando as atuais estragam.</label>
+                    <label class="opcao-item"><input type="radio" name="g4" value="5"> c) Compro roupas baratas para usar poucas vezes.</label>
+                    <label class="opcao-item"><input type="radio" name="g4" value="0"> d) Sigo tendências e compro roupas toda semana.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo" style="color: #40af9b;">Questão 5</div>
+                    <p class="pergunta-texto">Como você atua socialmente sobre o tema?</p>
+                    <label class="opcao-item"><input type="radio" name="g5" value="20"> a) Converso com amigos e cobro ações sustentáveis.</label>
+                    <label class="opcao-item"><input type="radio" name="g5" value="10"> b) Sigo páginas ecológicas e tento aprender mais.</label>
+                    <label class="opcao-item"><input type="radio" name="g5" value="5"> c) Acho importante, mas não mudo meus hábitos.</label>
+                    <label class="opcao-item"><input type="radio" name="g5" value="0"> d) Acredito que o aquecimento global é um exagero.</label>
+                </div>
+            </form>
+            <button class="btn-geral" style="background-color: #40af9b;" onclick="processarResultadoGeral()">Analisar Meu Índice</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

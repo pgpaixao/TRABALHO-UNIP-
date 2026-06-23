@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula - Projeto Sustentabilidade PRO+</title>
+    <link rel="icon" href="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="desktop ativa">
+        <header>
+            <div class="logo" onclick="abrirTela('home')">
+                <img src="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <span onclick="abrirTela('modulos')">Iniciar Curso</span>
+                <span onclick="abrirTela('quiz_geral')">Iniciar Quiz Sustentável</span>
+                <span onclick="abrirTela('sobre')">Sobre nós</span>
+            </div>
+            <div class="user-icon"></div>
+        </header>
+        <div class="modulo-container">
+            <div class="modulo-titulo-principal">Módulo 1 – Fundamentos do Aquecimento Global: Causas e Evidências</div>
+            <div class="subtitulo">1. Tempo e Clima: qual a diferença?</div>
+            <p class="texto-conteudo">Tempo: estado momentâneo da atmosfera em um local (chuva hoje, temperatura amanhã).<br><br>Clima: comportamento médio da atmosfera ao longo de décadas (média de chuvas e temperaturas de uma região).<br><br>O aquecimento global é uma alteração de longo prazo no clima da Terra, não um evento isolado.</p>
+            <div class="subtitulo">2. O Efeito Estufa Natural</div>
+            <p class="texto-conteudo">A atmosfera possui gases que retêm parte do calor do Sol, como uma manta térmica. Sem esse fenômeno natural, a temperatura média da Terra seria cerca de -18 °C, e não os atuais 15 °C.<br><br>Gases de efeito estufa (GEE) naturais: vapor d’água (H₂O), dióxido de carbono (CO₂), metano (CH₄), óxido nitroso (N₂O) e ozônio (O₃).</p>
+            <div class="subtitulo">3. A Intensificação Humana: o Efeito Estufa Ampliado</div>
+            <p class="texto-conteudo">Atividades humanas estão lançando quantidades extras de GEE, principalmente:</p>
+            <ul class="texto-conteudo">
+                <li>Queima de combustíveis fósseis (carvão, petróleo, gás natural) → libera CO₂.</li>
+                <li>Desmatamento e queimadas → reduzem a absorção de CO₂ pelas florestas e emitem carbono.</li>
+                <li>Agricultura e pecuária → emitem metano (fermentação entérica do gado) e óxido nitroso (fertilizantes).</li>
+                <li>Processos industriais e aterros sanitários → emitem gases como CFCs, metano, etc.</li>
+            </ul>
+            <p class="texto-conteudo">O excesso desses gases intensifica o efeito estufa natural, elevando a temperatura média do planeta – por isso chamamos de aquecimento global antrópico.</p>
+            <div class="subtitulo">4. Principais Evidências Científicas</div>
+            <ul class="texto-conteudo">
+                <li>Aumento da temperatura média global – cerca de 1,1 °C desde o período pré-industrial (1850-1900).</li>
+                <li>Derretimento de geleiras e calotas polares – Groenlândia e Antártida perdem bilhões de toneladas de gelo por ano.</li>
+                <li>Elevação do nível do mar – em média 20 cm desde 1880, por expansão térmica dos oceanos e derretimento do gelo continental.</li>
+                <li>Aumento de eventos climáticos extremos – ondas de calor, secas prolongadas, tempestades mais intensas.</li>
+                <li>Acidificação dos oceanos – os oceanos absorvem cerca de 25% do CO₂ emitido, tornando a água mais ácida e ameaçando corais e ecossistemas marinhos.</li>
+                <li>Registros de satélites, testemunhos de gelo e anéis de árvores – mostram que a concentração atual de CO₂ (acima de 420 ppm) é a maior em pelo menos 800 mil anos.</li>
+            </ul>
+            <div class="subtitulo">5. Resumo do Módulo</div>
+            <p class="texto-conteudo">O aquecimento global é o aumento de longo prazo na temperatura média do planeta, provocado pela intensificação humana do efeito estufa. Os GEE emitidos por indústrias, transportes, agropecuária e desmatamento acumulam-se na atmosfera. Evidências sólidas, como o derretimento do gelo e a elevação do nível do mar, demonstram que o clima já está mudando.</p>
+            <button class="btn-geral" onclick="abrirTela('quiz_modulo')">Realizar teste</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

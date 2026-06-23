@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Módulo - Projeto Sustentabilidade PRO+</title>
+    <link rel="icon" href="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="desktop ativa">
+        <header>
+            <div class="logo" onclick="abrirTela('home')">
+                <img src="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <span onclick="abrirTela('modulos')">Iniciar Curso</span>
+                <span onclick="abrirTela('quiz_geral')">Iniciar Quiz Sustentável</span>
+                <span onclick="abrirTela('sobre')">Sobre nós</span>
+            </div>
+            <div class="user-icon"></div>
+        </header>
+        <div class="modulo-container">
+            <div class="modulo-titulo-principal">Prova – Módulo 1</div>
+            <p class="texto-conteudo" style="margin-bottom: 30px;">Assinale a alternativa correta para cada questão.</p>
+            <form id="form-quiz-modulo">
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">1. Qual é a principal diferença entre tempo e clima?</div>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> a) Tempo refere-se à temperatura e clima à umidade do ar.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="correto"> b) Tempo é o estado momentâneo da atmosfera; clima é o padrão de longo prazo.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> c) Clima é o que acontece em um dia; tempo é a média de 30 anos.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> d) Não há diferença; os termos são sinônimos.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">2. Sem o efeito estufa natural, a temperatura média da Terra seria aproximadamente:</div>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> a) 30 °C</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> b) 15 °C</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> c) 0 °C</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="correto"> d) -18 °C</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">3. Qual destes é um gás de efeito estufa (GEE) natural?</div>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> a) Oxigênio (O₂)</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> b) Nitrogênio (N₂)</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="correto"> c) Metano (CH₄)</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> d) Argônio (Ar)</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">4. Qual atividade humana mais contribui para o aumento do CO₂ atmosférico?</div>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> a) Pecuária leiteira</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> b) Cultivo de arroz irrigado</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="correto"> c) Queima de combustíveis fósseis</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> d) Uso de fertilizantes nitrogenados</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">5. Por que o desmatamento agrava o aquecimento global?</div>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> a) Porque o solo descoberto reflete mais luz solar.</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> b) Porque as árvores liberam metano ao serem cortadas.</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="correto"> c) Porque reduz a capacidade de absorção de CO₂ da atmosfera.</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> d) Porque aumenta a quantidade de vapor d’água na região.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">6. Qual das alternativas NÃO é uma evidência do aquecimento global?</div>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> a) Diminuição da área de gelo no Ártico.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> b) Aumento do nível médio dos oceanos.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="correto"> c) Crescimento uniforme das geleiras em todos os continentes.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> d) Aumento na frequência de ondas de calor extremas.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">7. Qual a concentração atual aproximada de CO₂ na atmosfera (em partes por milhão)?</div>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> a) 280 ppm</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> b) 350 ppm</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="correto"> c) 420 ppm</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> d) 550 ppm</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">8. Além do derretimento do gelo continental, o que mais contribui para a elevação do nível do mar?</div>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> a) Aumento da evaporação dos oceanos.</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="correto"> b) Expansão térmica da água do mar devido ao aquecimento.</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> c) Diminuição da salinidade.</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> d) Afundamento das placas tectônicas.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">9. A acidificação dos oceanos é causada principalmente por:</div>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> a) Derretimento de icebergs que diluem a água salgada.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="correto"> b) Absorção de CO₂ atmosférico pela água do mar.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> c) Aumento das chuvas ácidas nas regiões polares.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> d) Vazamento de petróleo nos ecossistemas marinhos.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">10. Qual fonte de energia é considerada a maior responsável histórica pelas emissões de CO₂ de origem fóssil?</div>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> a) Energia nuclear</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="correto"> b) Carvão mineral</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> c) Energia eólica</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> d) Hidroeletricidade</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">11. Qual gás de efeito estufa é emitido principalmente pela pecuária (fermentação entérica)?</div>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> a) Dióxido de carbono (CO₂)</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> b) Óxido nitroso (N₂O)</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="correto"> c) Metano (CH₄)</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> d) Clorofluorcarbono (CFC)</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">12. Testemunhos de gelo da Antártida permitem concluir que:</div>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> a) O CO₂ sempre se manteve estável nos últimos 800 mil anos.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="correto"> b) As concentrações atuais de CO₂ são as maiores em pelo menos 800 mil anos.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> c) O clima nunca variou antes da Revolução Industrial.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> d) A temperatura global atual é mais baixa do que durante a última era glacial.</label>
+                </div>
+            </form>
+            <button class="btn-geral" onclick="processarResultadoModulo()">Ver Meu Resultado Final</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>

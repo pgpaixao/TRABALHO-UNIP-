@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Quiz Módulo 2 - Projeto Sustentabilidade PRO+</title>
+    <link rel="icon" href="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" type="image/png">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="desktop ativa">
+        <header>
+            <div class="logo" onclick="abrirTela('home')">
+                <img src="https://images.vexels.com/media/users/3/145134/isolated/lists/46b65a02ff99e7bb4e84d4d3d627a729-icone-de-raios-nitidos-do-sol.png" alt="Logo">
+            </div>
+            <div class="nav-links">
+                <span onclick="abrirTela('modulos')">Iniciar Curso</span>
+                <span onclick="abrirTela('quiz_geral')">Iniciar Quiz Sustentável</span>
+                <span onclick="abrirTela('sobre')">Sobre nós</span>
+            </div>
+            <div class="user-icon"></div>
+        </header>
+        <div class="modulo-container">
+            <div class="modulo-titulo-principal">Prova – Módulo 2</div>
+            <p class="texto-conteudo" style="margin-bottom: 30px;">Assinale a alternativa correta para cada questão.</p>
+            <form id="form-quiz-modulo2">
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">1. O branqueamento de corais é causado principalmente por:</div>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> a) Aumento da salinidade dos oceanos.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> b) Pesca predatória de peixes-recife.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="correto"> c) Aumento da temperatura da água.</label>
+                    <label class="opcao-item"><input type="radio" name="m1" value="errado"> d) Excesso de nutrientes de rios poluídos.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">2. Quanto o pH da superfície oceânica já caiu desde a Revolução Industrial?</div>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> a) 0,01 unidade</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="correto"> b) 0,1 unidade</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> c) 1,0 unidade</label>
+                    <label class="opcao-item"><input type="radio" name="m2" value="errado"> d) 2,0 unidades</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">3. O que são “refugiados climáticos”?</div>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> a) Pessoas que fogem de guerras causadas pelo clima.</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="correto"> b) Populações que se deslocam por impactos ambientais como seca, inundações ou perda de terras.</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> c) Animais que migram para regiões mais frias.</label>
+                    <label class="opcao-item"><input type="radio" name="m3" value="errado"> d) Turistas que viajam para regiões de clima ameno.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">4. Qual fenômeno NÃO é considerado um evento climático extremo intensificado pelo aquecimento global?</div>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> a) Ondas de calor prolongadas.</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> b) Furacões de categoria 5.</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="correto"> c) Terremotos submarinos.</label>
+                    <label class="opcao-item"><input type="radio" name="m4" value="errado"> d) Chuvas torrenciais que causam inundações.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">5. Por que a redução da cobertura de gelo no Ártico acelera o aquecimento?</div>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> a) O gelo derretido libera grandes quantidades de CO₂.</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="correto"> b) A superfície escura do oceano absorve mais radiação solar do que o gelo branco.</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> c) O derretimento reduz a evaporação, diminuindo as chuvas.</label>
+                    <label class="opcao-item"><input type="radio" name="m5" value="errado"> d) As correntes oceânicas se tornam mais frias.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">6. Qual a relação entre aquecimento global e doenças transmitidas por mosquitos?</div>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> a) O calor elimina os mosquitos, reduzindo doenças como dengue.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="correto"> b) A expansão de áreas quentes amplia a região de atuação dos vetores.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> c) O frio mais intenso nas regiões polares concentra os mosquitos nos trópicos.</label>
+                    <label class="opcao-item"><input type="radio" name="m6" value="errado"> d) Não há relação comprovada.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">7. O degelo do permafrost representa um risco climático porque:</div>
+                    <label class="opcao-item"><input type="radio" name="m7" value="correto"> a) Libera metano e CO₂ presos no solo congelado.</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> b) Cria novos lagos que resfriam o planeta.</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> c) Aumenta a superfície branca refletora.</label>
+                    <label class="opcao-item"><input type="radio" name="m7" value="errado"> d) Permite o cultivo agrícola em regiões antes geladas.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">8. Estima-se que, com um aquecimento de +2 °C, qual a porcentagem de espécies terrestres sob alto risco de extinção?</div>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> a) Até 2%</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> b) Até 10%</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="correto"> c) Até 18%</label>
+                    <label class="opcao-item"><input type="radio" name="m8" value="errado"> d) Até 50%</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">9. Em relação à segurança alimentar, espera-se que o aquecimento global:</div>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> a) Aumente a produtividade de todas as culturas, graças ao CO₂ extra.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="correto"> b) Reduza safras de grãos essenciais e desloque áreas de cultivo.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> c) Afete apenas a pecuária, sem impacto na agricultura.</label>
+                    <label class="opcao-item"><input type="radio" name="m9" value="errado"> d) Não cause impacto, pois a tecnologia agrícola compensará qualquer perda.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">10. Qual setor da população global é mais vulnerável às consequências do aquecimento global?</div>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> a) Países desenvolvidos com economias baseadas em tecnologia.</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> b) Grandes corporações do agronegócio.</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="correto"> c) Comunidades de baixa renda e países em desenvolvimento.</label>
+                    <label class="opcao-item"><input type="radio" name="m10" value="errado"> d) Habitantes de zonas temperadas com estações bem definidas.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">11. As geleiras que abastecem grandes rios na Ásia e América do Sul estão:</div>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> a) Crescendo devido ao aumento das nevascas.</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> b) Estáveis, sem mudanças significativas.</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="correto"> c) Em recuo acelerado, ameaçando o abastecimento futuro de água.</label>
+                    <label class="opcao-item"><input type="radio" name="m11" value="errado"> d) Derretendo apenas no verão, mas recuperando-se completamente no inverno.</label>
+                </div>
+                <div class="pergunta-bloco">
+                    <div class="pergunta-titulo">12. Qual das seguintes opções é um exemplo de feedback positivo no sistema climático?</div>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> a) Aumento da cobertura de nuvens que reflete mais luz solar.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="correto"> b) Derretimento de gelo que reduz o albedo e aumenta a absorção de calor.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> c) Crescimento de florestas que sequestram mais CO₂.</label>
+                    <label class="opcao-item"><input type="radio" name="m12" value="errado"> d) Intensificação da fotossíntese oceânica que retira CO₂ da água.</label>
+                </div>
+            </form>
+            <button class="btn-geral" onclick="processarResultadoModulo2()">Ver Meu Resultado Final</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
